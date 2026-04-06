@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "command": "echo '{\"additional_context\":\"[Cookie Run Web] AGENTS.md 와 docs/architecture.md 를 기준으로 한다. 게임은 순수 HTML+JS+Canvas2D + requestAnimationFrame 이며 런타임 외부 게임 라이브러리를 쓰지 않는다. 상태: menu(난이도 ←→ Space 시작) / playing / gameover(R→menu). 난이도는 src/data/balance.js 의 DIFFICULTY. 지형은 월드 X 제어점 보간, 발은 groundYAt(footWorldX)에 맞춤. 일반 젤리=점수, 하트=체력. 루프·메뉴는 cookie-run-core-loop, 지형·스폰은 cookie-run-world-scroll, 충돌은 cookie-run-collision-score, 에셋은 cookie-run-assets 를 확인한다.\"}'",
+        "timeout": 5
+      }
+    ]
+  }
+}
